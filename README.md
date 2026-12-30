@@ -81,7 +81,7 @@ repository (see Data availability).
 - `03b_rrna_report.sh` — rRNA removal summary per library.
 - `08_read_summary.sh` — Read accounting per library: raw, clean, mRNA, mapped, deduplicated.
 
-## 02_reference_selection — Choosing the symbiont reference genome
+## 02_reference_selection — Symbiont reference genome
 
 - `01_sanitize_ref.sh` — Normalises contig names in the candidate genomes.
 - `02_skani_ani.sh` — Dereplicates 355 candidate genomes by ANI (skani v0.3.2).
@@ -99,7 +99,7 @@ repository (see Data availability).
 - `06_dedup.sh` — UMI deduplication per organism (umi-tools v1.1.6).
 - `07_featurecounts.sh` — Host gene counts against the BRAKER v3.0.8 annotation.
 
-## 04_bacterial_detection — Figure 1 and the symbiont detection statistics
+## 04_bacterial_detection — Symbiont detection statistics
 
 - `22_symbiont_mapping_audit.sh` — Per-library symbiont counts and genome coverage breadth.
 - `22b_symbiont_mapping_audit.sh` — Revised audit adding the deduplicated columns.  _(from the revision round)_
