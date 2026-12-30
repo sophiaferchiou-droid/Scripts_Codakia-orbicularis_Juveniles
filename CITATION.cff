@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite both the software and the paper."
+title: "Analysis code for symbiont establishment in naive juvenile Codakia orbicularis"
+abstract: >-
+  Dual RNA-seq pipeline and analysis scripts used to quantify bacterial
+  transcript acquisition and host transcriptional responses in aposymbiotic
+  juvenile Codakia orbicularis exposed to crude sediment, a Codakia-derived
+  symbiont enrichment, or the free-living chemoautotroph Sedimenticola
+  thiotaurini.
+authors:
+  - family-names: Ferchiou
+    given-names: Sophia
+    orcid: "https://orcid.org/REPLACE-WITH-YOUR-ORCID"
+    affiliation: "Division of Microbial Ecology, University of Vienna, Austria"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-30"
+keywords:
+  - chemosymbiosis
+  - dual RNA-seq
+  - Lucinidae
+  - Codakia orbicularis
+  - Thiodiazotropha

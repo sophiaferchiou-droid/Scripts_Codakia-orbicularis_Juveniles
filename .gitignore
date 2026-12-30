@@ -1,0 +1,21 @@
+# Data and results are archived separately (see README, Data availability).
+data/
+analysis/
+results/
+figures/
+logs/
+*.bam
+*.bai
+*.fastq
+*.fastq.gz
+*.fq.gz
+*.sam
+*.counts
+*.rds
+*.RData
+.Rhistory
+.Rproj.user/
+__pycache__/
+*.pyc
+slurm-*.out
+.DS_Store
