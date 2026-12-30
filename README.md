@@ -40,12 +40,10 @@ Built and run on a SLURM cluster. Versions used in the paper:
 | Clustering | dynamicTreeCut |
 | Genome comparison | minimap2, skani, sourmash |
 
-Conda environments are built by `00_setup/00_setup_envs.sh`.
 
 ## Running the pipeline
 
-Every shell script resolves the project directory from `PIPELINE_ROOT`, which
-defaults to the path used for the paper. Point it at your own copy:
+Every shell script resolves the project directory from `PIPELINE_ROOT`
 
 ```bash
 export PIPELINE_ROOT=/path/to/project
@@ -59,24 +57,12 @@ within it. Scripts are numbered in the order of the Methods, so the folder
 names double as a map of the pipeline.
 
 Input FASTQ files, reference genomes and intermediate results are not in this
-repository (see Data availability). With those in place and `PIPELINE_ROOT`
-set, the numbered scripts reproduce the figures and supplementary tables.
+repository (see Data availability).
 
 ## Data availability
 
-- Raw sequencing reads: ENA/SRA accession **[to be added on acceptance]**
-- *Ca.* T. endolucinida strain COS reference used for mapping: GenBank `MARB01`
-- *Ca.* T. endolucinida isolate P32, used for comparative genomics: ENA
-  `CDXHCG01` (study `PRJEB101735`)
-- *S. thiotaurini* SIP-G1: GenBank `CP011412`, `CP011413`
-- Processed count matrices, DESeq2 results and supplementary tables: see the
-  published supplementary material.
+- Raw sequencing reads: ENA/SRA accession (PRJNA1563989)
 
-## Repository contents
-
-Numbered folders follow the order of the Methods. Scripts that did not
-contribute to the paper are kept in `not_used_in_paper/` for the record;
-nothing has been deleted.
 
 ## 00_setup — Configuration and environment
 
@@ -151,18 +137,6 @@ nothing has been deleted.
 - `plot_patterns_lfc.R` — Pattern trajectory plots.
 - `06_pattern_functions.R` — Functional categories per pattern.  _(from the revision round)_
 
-## 09_figures_tables — Manuscript figures and supplementary tables
-
-- `00_setup.R` — Shared palette, theme and paths; sourced by every figure script.  _(from the revision round)_
-- `02_fig1.R` — Figure 1, earlier two-panel version.  _(from the revision round)_
-- `Figure_Supplementary_Symbiont.R` — Figure 1, both bacteria on a common axis.  _(from the revision round)_
-- `03_figures.R` — Figures 2 to 5.  _(from the revision round)_
-- `04_pca_heatmap.R` — PCA and all-contrasts heatmap.
-- `05_heatmap_geneset.R` — Gene-set heatmaps.
-- `01_tables.R` — Supplementary tables S1 to S5.  _(from the revision round)_
-- `fig3_block.R` — Figure 3 panel helper.  _(from the revision round)_
-- `fig4_table.R` — Figure 4 gene table.  _(from the revision round)_
-- `colourblind_palette.R` — Colour definitions.
 
 ## 10_comparative_genomics — Symbiont versus S. thiotaurini genome comparison
 
@@ -174,42 +148,6 @@ nothing has been deleted.
 - `25_check_v2.sh` — Validation of a candidate replacement assembly.
 - `26_check_ref.sh` — Validation of the P32 assembly against strain COS.
 
-## not_used_in_paper
-
-- `01_consolidate.py` — Built the internal progress report, not the manuscript
-- `02_patterns.py` — Built the internal progress report
-- `03_figures.py` — Built the internal progress report
-- `04_report.py` — Built the internal progress report
-- `05_fig1_final.py` — Built the internal progress report
-- `06_provenance.py` — Built the internal progress report
-- `06a_build_symbiont_panel.sh` — Symbiont marker-gene panel, not reported
-- `06b_symbiont_panel_map.sh` — Symbiont marker-gene panel
-- `06c_panel_report.sh` — Symbiont marker-gene panel
-- `07_figS_common_axis.R` — Earlier name of Figure_Supplementary_Symbiont.R
-- `07_legends.py` — Built the internal progress report
-- `08_schema.py` — Built the internal progress report
-- `09_deseq2_merged.sh` — DESeq2 on the StringTie-merged annotation
-- `09_methods.py` — Built the internal progress report
-- `10_methods_v2.py` — Built the internal progress report
-- `10a_stringtie.sh` — StringTie route, superseded by the BRAKER annotation
-- `10a_stringtie_strict.sh` — StringTie route
-- `10b_stringtie_merge.sh` — StringTie route
-- `10b_stringtie_merge_strict.sh` — StringTie route
-- `10c_featurecounts_merged.sh` — StringTie route
-- `Figure_1A_Corrections.R` — Working copy of the Figure 1A revision
-- `build_function_sets.R` — Builds the exploratory gene sets
-- `config.sh.3org.bak` — Backup of an earlier three-organism configuration
-- `deseq2_analysis.R` — Earlier DESeq2 script, superseded by deseq2_main_arms.R
-- `deseq2_main_merged.R` — DESeq2 on the StringTie-merged annotation
-- `geneset_tests.R` — Exploratory gene-set tests
-- `heatmaps.R` — Exploratory heatmaps
-- `immune_panel.R` — Exploratory immune gene panel
-- `ins.py` — Scratch utility
-- `module_analysis.R` — WGCNA module interpretation, not reported
-- `organize.sh` — Housekeeping utility
-- `symbiont_trajectory.R` — Exploratory symbiont load plots
-- `t1_deepdive.R` — Exploratory analysis of the day-2 response
-- `wgcna_modules.R` — WGCNA module detection, not reported
 
 ## Citing
 
